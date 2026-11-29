@@ -1,7 +1,9 @@
-package main // Обозначение пакета
+package main
 
-import "fmt" // Импорты пакетов, fmt - это стандартный  пакет GO с функциями ввода/вывода
+import "fmt"
 
-func main() { // Объявление функции, а main() - это точка входа в программу
-	fmt.Println("Hello, World!") // Вызов функции Println из пакета fmt. Она выводит текст в консоль с переводом на некст строку
-} // Тело функции закрыто
+func main() {
+	fmt.Println("Hello, Go!")
+	fmt.Println("My name is OneQu1z.")
+	fmt.Println("I want to become a Go Backend Developer!")
+}
